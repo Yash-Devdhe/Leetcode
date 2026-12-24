@@ -51,6 +51,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | ------- |
 | [0009-palindrome-number](https://github.com/Yash-Devdhe/Leetcode/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/Yash-Devdhe/Leetcode/tree/master/0050-powx-n) |
+| [0319-bulb-switcher](https://github.com/Yash-Devdhe/Leetcode/tree/master/0319-bulb-switcher) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Yash-Devdhe/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Greedy
 |  |
@@ -136,4 +137,8 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Yash-Devdhe/Leetcode/tree/master/0169-majority-element) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Yash-Devdhe/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
