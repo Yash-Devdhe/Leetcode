@@ -19,6 +19,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Yash-Devdhe/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Yash-Devdhe/Leetcode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/Yash-Devdhe/Leetcode/tree/master/1470-shuffle-the-array) |
+| [1920-build-array-from-permutation](https://github.com/Yash-Devdhe/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Yash-Devdhe/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Yash-Devdhe/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Yash-Devdhe/Leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -133,6 +134,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 |  |
 | ------- |
 | [1441-build-an-array-with-stack-operations](https://github.com/Yash-Devdhe/Leetcode/tree/master/1441-build-an-array-with-stack-operations) |
+| [1920-build-array-from-permutation](https://github.com/Yash-Devdhe/Leetcode/tree/master/1920-build-array-from-permutation) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
