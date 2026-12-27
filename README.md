@@ -17,6 +17,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | [0645-set-mismatch](https://github.com/Yash-Devdhe/Leetcode/tree/master/0645-set-mismatch) |
 | [0832-flipping-an-image](https://github.com/Yash-Devdhe/Leetcode/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Yash-Devdhe/Leetcode/tree/master/0867-transpose-matrix) |
+| [0989-add-to-array-form-of-integer](https://github.com/Yash-Devdhe/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Yash-Devdhe/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Yash-Devdhe/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Yash-Devdhe/Leetcode/tree/master/1389-create-target-array-in-the-given-order) |
@@ -66,6 +67,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | [0009-palindrome-number](https://github.com/Yash-Devdhe/Leetcode/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/Yash-Devdhe/Leetcode/tree/master/0050-powx-n) |
 | [0319-bulb-switcher](https://github.com/Yash-Devdhe/Leetcode/tree/master/0319-bulb-switcher) |
+| [0989-add-to-array-form-of-integer](https://github.com/Yash-Devdhe/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1512-number-of-good-pairs](https://github.com/Yash-Devdhe/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Yash-Devdhe/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3894-traffic-signal-color](https://github.com/Yash-Devdhe/Leetcode/tree/master/3894-traffic-signal-color) |
