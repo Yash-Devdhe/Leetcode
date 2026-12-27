@@ -16,6 +16,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | [0485-max-consecutive-ones](https://github.com/Yash-Devdhe/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/Yash-Devdhe/Leetcode/tree/master/0645-set-mismatch) |
 | [0832-flipping-an-image](https://github.com/Yash-Devdhe/Leetcode/tree/master/0832-flipping-an-image) |
+| [0867-transpose-matrix](https://github.com/Yash-Devdhe/Leetcode/tree/master/0867-transpose-matrix) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Yash-Devdhe/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Yash-Devdhe/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Yash-Devdhe/Leetcode/tree/master/1389-create-target-array-in-the-given-order) |
@@ -150,12 +151,14 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Yash-Devdhe/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0832-flipping-an-image](https://github.com/Yash-Devdhe/Leetcode/tree/master/0832-flipping-an-image) |
+| [0867-transpose-matrix](https://github.com/Yash-Devdhe/Leetcode/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Yash-Devdhe/Leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Yash-Devdhe/Leetcode/tree/master/1672-richest-customer-wealth) |
 ## Simulation
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/Yash-Devdhe/Leetcode/tree/master/0832-flipping-an-image) |
+| [0867-transpose-matrix](https://github.com/Yash-Devdhe/Leetcode/tree/master/0867-transpose-matrix) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Yash-Devdhe/Leetcode/tree/master/1389-create-target-array-in-the-given-order) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Yash-Devdhe/Leetcode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1920-build-array-from-permutation](https://github.com/Yash-Devdhe/Leetcode/tree/master/1920-build-array-from-permutation) |
