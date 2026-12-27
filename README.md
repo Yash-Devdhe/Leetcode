@@ -66,6 +66,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | [0319-bulb-switcher](https://github.com/Yash-Devdhe/Leetcode/tree/master/0319-bulb-switcher) |
 | [1512-number-of-good-pairs](https://github.com/Yash-Devdhe/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Yash-Devdhe/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/Yash-Devdhe/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -111,6 +112,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | [1021-remove-outermost-parentheses](https://github.com/Yash-Devdhe/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Yash-Devdhe/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Yash-Devdhe/Leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/Yash-Devdhe/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -157,6 +159,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | [1920-build-array-from-permutation](https://github.com/Yash-Devdhe/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Yash-Devdhe/Leetcode/tree/master/1929-concatenation-of-array) |
 | [3842-toggle-light-bulbs](https://github.com/Yash-Devdhe/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Yash-Devdhe/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
