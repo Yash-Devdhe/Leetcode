@@ -36,6 +36,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Yash-Devdhe/Leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Yash-Devdhe/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3842-toggle-light-bulbs](https://github.com/Yash-Devdhe/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Yash-Devdhe/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Enumeration
 |  |
 | ------- |
@@ -180,4 +181,5 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Yash-Devdhe/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/Yash-Devdhe/Leetcode/tree/master/1732-find-the-highest-altitude) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Yash-Devdhe/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
