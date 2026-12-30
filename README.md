@@ -10,6 +10,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Yash-Devdhe/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/Yash-Devdhe/Leetcode/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/Yash-Devdhe/Leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/Yash-Devdhe/Leetcode/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Yash-Devdhe/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Yash-Devdhe/Leetcode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Yash-Devdhe/Leetcode/tree/master/0169-majority-element) |
@@ -87,6 +88,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Yash-Devdhe/Leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Yash-Devdhe/Leetcode/tree/master/0169-majority-element) |
 | [0645-set-mismatch](https://github.com/Yash-Devdhe/Leetcode/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Yash-Devdhe/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -149,6 +151,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Yash-Devdhe/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/Yash-Devdhe/Leetcode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/Yash-Devdhe/Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Yash-Devdhe/Leetcode/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/Yash-Devdhe/Leetcode/tree/master/0567-permutation-in-string) |
@@ -201,4 +204,12 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Yash-Devdhe/Leetcode/tree/master/0509-fibonacci-number) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Yash-Devdhe/Leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Yash-Devdhe/Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
