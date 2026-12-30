@@ -20,6 +20,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | [0832-flipping-an-image](https://github.com/Yash-Devdhe/Leetcode/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Yash-Devdhe/Leetcode/tree/master/0867-transpose-matrix) |
 | [0989-add-to-array-form-of-integer](https://github.com/Yash-Devdhe/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Yash-Devdhe/Leetcode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Yash-Devdhe/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Yash-Devdhe/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Yash-Devdhe/Leetcode/tree/master/1389-create-target-array-in-the-given-order) |
@@ -74,12 +75,14 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | [0319-bulb-switcher](https://github.com/Yash-Devdhe/Leetcode/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Yash-Devdhe/Leetcode/tree/master/0509-fibonacci-number) |
 | [0989-add-to-array-form-of-integer](https://github.com/Yash-Devdhe/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Yash-Devdhe/Leetcode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1512-number-of-good-pairs](https://github.com/Yash-Devdhe/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Yash-Devdhe/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3894-traffic-signal-color](https://github.com/Yash-Devdhe/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Yash-Devdhe/Leetcode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Yash-Devdhe/Leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Sorting
 |  |
