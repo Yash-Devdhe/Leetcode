@@ -7,6 +7,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Yash-Devdhe/Leetcode/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Yash-Devdhe/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/Yash-Devdhe/Leetcode/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/Yash-Devdhe/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Yash-Devdhe/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -144,6 +145,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Yash-Devdhe/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Yash-Devdhe/Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Yash-Devdhe/Leetcode/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/Yash-Devdhe/Leetcode/tree/master/0567-permutation-in-string) |
