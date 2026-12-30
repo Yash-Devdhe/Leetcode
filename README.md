@@ -30,6 +30,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | [1572-matrix-diagonal-sum](https://github.com/Yash-Devdhe/Leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Yash-Devdhe/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/Yash-Devdhe/Leetcode/tree/master/1732-find-the-highest-altitude) |
+| [1854-maximum-population-year](https://github.com/Yash-Devdhe/Leetcode/tree/master/1854-maximum-population-year) |
 | [1920-build-array-from-permutation](https://github.com/Yash-Devdhe/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Yash-Devdhe/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Yash-Devdhe/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -107,6 +108,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | [0169-majority-element](https://github.com/Yash-Devdhe/Leetcode/tree/master/0169-majority-element) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Yash-Devdhe/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Yash-Devdhe/Leetcode/tree/master/1512-number-of-good-pairs) |
+| [1854-maximum-population-year](https://github.com/Yash-Devdhe/Leetcode/tree/master/1854-maximum-population-year) |
 ## Binary Search
 |  |
 | ------- |
@@ -188,6 +190,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Yash-Devdhe/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/Yash-Devdhe/Leetcode/tree/master/1732-find-the-highest-altitude) |
+| [1854-maximum-population-year](https://github.com/Yash-Devdhe/Leetcode/tree/master/1854-maximum-population-year) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Yash-Devdhe/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Memoization
 |  |
