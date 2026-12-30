@@ -63,12 +63,14 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | ------- |
 | [0050-powx-n](https://github.com/Yash-Devdhe/Leetcode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/Yash-Devdhe/Leetcode/tree/master/0206-reverse-linked-list) |
+| [0509-fibonacci-number](https://github.com/Yash-Devdhe/Leetcode/tree/master/0509-fibonacci-number) |
 ## Math
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Yash-Devdhe/Leetcode/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/Yash-Devdhe/Leetcode/tree/master/0050-powx-n) |
 | [0319-bulb-switcher](https://github.com/Yash-Devdhe/Leetcode/tree/master/0319-bulb-switcher) |
+| [0509-fibonacci-number](https://github.com/Yash-Devdhe/Leetcode/tree/master/0509-fibonacci-number) |
 | [0989-add-to-array-form-of-integer](https://github.com/Yash-Devdhe/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1512-number-of-good-pairs](https://github.com/Yash-Devdhe/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Yash-Devdhe/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -92,6 +94,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | ------- |
 | [0053-maximum-subarray](https://github.com/Yash-Devdhe/Leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Yash-Devdhe/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0509-fibonacci-number](https://github.com/Yash-Devdhe/Leetcode/tree/master/0509-fibonacci-number) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -186,4 +189,8 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | [1480-running-sum-of-1d-array](https://github.com/Yash-Devdhe/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/Yash-Devdhe/Leetcode/tree/master/1732-find-the-highest-altitude) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Yash-Devdhe/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Yash-Devdhe/Leetcode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
