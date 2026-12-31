@@ -78,6 +78,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | [0989-add-to-array-form-of-integer](https://github.com/Yash-Devdhe/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Yash-Devdhe/Leetcode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1512-number-of-good-pairs](https://github.com/Yash-Devdhe/Leetcode/tree/master/1512-number-of-good-pairs) |
+| [1523-count-odd-numbers-in-an-interval-range](https://github.com/Yash-Devdhe/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Yash-Devdhe/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3894-traffic-signal-color](https://github.com/Yash-Devdhe/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Greedy
