@@ -119,6 +119,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Yash-Devdhe/Leetcode/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/Yash-Devdhe/Leetcode/tree/master/0704-binary-search) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Yash-Devdhe/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Yash-Devdhe/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -218,4 +219,8 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Yash-Devdhe/Leetcode/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Yash-Devdhe/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
