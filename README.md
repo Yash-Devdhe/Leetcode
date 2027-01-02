@@ -57,6 +57,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | [0645-set-mismatch](https://github.com/Yash-Devdhe/Leetcode/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Yash-Devdhe/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Yash-Devdhe/Leetcode/tree/master/1512-number-of-good-pairs) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Yash-Devdhe/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Yash-Devdhe/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
@@ -133,6 +134,7 @@ In this repo i have uploaded all leetcdoe questions that i hacve solved
 | [0796-rotate-string](https://github.com/Yash-Devdhe/Leetcode/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Yash-Devdhe/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Yash-Devdhe/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Yash-Devdhe/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Yash-Devdhe/Leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3894-traffic-signal-color](https://github.com/Yash-Devdhe/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Stack
